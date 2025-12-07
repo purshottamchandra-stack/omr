@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upload Answer Sheet</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <h2>Upload Your Answer Sheet</h2>
+            <form id="uploadForm">
+                <div class="form-group">
+                    <label for="csvFile">Select CSV File:</label>
+                    <input type="file" id="csvFile" accept=".csv" required>
+                </div>
+                <button type="submit">Upload</button>
+            </form>
+            <div id="validationMessage" class="validation-message"></div>
+            <a href="template.csv" download>Download Template CSV</a>
+        </div>
+    </div>
+    <script src="../js/main.js"></script>
+</body>
+</html>

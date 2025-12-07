@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student OMR Form</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <img src="https://drive.google.com/uc?id=1rH5VvFmHmxTO5vf4hkOwDKRab3S2mDH8" alt="Logo" class="logo">
+        <h1>Student OMR Form</h1>
+        <form id="omrForm">
+            <div class="form-group">
+                <label for="studentName">Student Name:</label>
+                <input type="text" id="studentName" name="studentName" required>
+            </div>
+            <div class="form-group">
+                <label for="registrationNumber">Registration Number:</label>
+                <input type="text" id="registrationNumber" name="registrationNumber" required>
+            </div>
+            <div class="form-group">
+                <label for="mobileNumber">Mobile Number:</label>
+                <input type="text" id="mobileNumber" name="mobileNumber" required>
+            </div>
+            <div class="form-group">
+                <label for="branchName">Branch Name:</label>
+                <select id="branchName" name="branchName" required>
+                    <option value="">Select Branch</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="courseName">Course Name:</label>
+                <select id="courseName" name="courseName" required>
+                    <option value="">Select Course</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="testCode">Test Code:</label>
+                <select id="testCode" name="testCode" required>
+                    <option value="">Select Test Code</option>
+                </select>
+            </div>
+            <div id="dynamicQuestions"></div>
+            <button type="submit">Submit OMR</button>
+        </form>
+    </div>
+    <script src="../js/main.js"></script>
+</body>
+</html>
